@@ -7,7 +7,7 @@ using namespace std;
 void typingtutor()
 {
     const string sentences[] = {
-        "You become what you hate or you hate what you become.",
+        "You've become what you hate or you hate what you've become.",
         "Practice makes perfect.",
         "He will abjure his allegiance to the king."
     };
@@ -55,7 +55,7 @@ int main()
 {
     cout << " " << endl;
     cout << "-------------------------------------------------" << endl;
-    cout << " Welcome to Abdullah & Saad's Typing Tutor! " << endl;
+    cout << " Welcome to Typing Tutor! " << endl;
     cout << "-------------------------------------------------" << endl;
     cout << " " << endl;
     typingtutor();
