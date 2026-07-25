@@ -1,6 +1,3 @@
-//Abdullah Ahmed - L1F23BSAI0061
-//Saad Akhtar - L1F23BSAI0081
-
 #include <iostream>
 #include <string>
 #include <chrono>
